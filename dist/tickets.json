@@ -1,0 +1,137 @@
+[
+    {
+        "id": "TKT-001",
+        "title": "Login page not loading on mobile",
+        "description": "Users are reporting that the login page fails to load on iOS Safari. The spinner appears but the form never renders.",
+        "customer": "Alice Johnson",
+        "priority": "high",
+        "status": "open",
+        "createdAt": "2026-04-01T08:23:00Z"
+    },
+    {
+        "id": "TKT-002",
+        "title": "Invoice PDF export broken",
+        "description": "Exporting invoices to PDF results in a blank file. Issue started after the v2.4.1 deployment.",
+        "customer": "Bob Martinez",
+        "priority": "critical",
+        "status": "in_progress",
+        "createdAt": "2026-04-02T10:45:00Z"
+    },
+    {
+        "id": "TKT-003",
+        "title": "Add dark mode support",
+        "description": "Feature request to add a dark mode toggle in user settings. Several users have requested this for accessibility reasons.",
+        "customer": "Clara Singh",
+        "priority": "low",
+        "status": "open",
+        "createdAt": "2026-04-03T14:10:00Z"
+    },
+    {
+        "id": "TKT-004",
+        "title": "Dashboard graphs not updating in real-time",
+        "description": "The analytics dashboard does not refresh data automatically. Users must manually reload the page to see updated metrics.",
+        "customer": "David Kim",
+        "priority": "medium",
+        "status": "in_progress",
+        "createdAt": "2026-04-04T09:30:00Z"
+    },
+    {
+        "id": "TKT-005",
+        "title": "Email notifications sent twice",
+        "description": "Customers are receiving duplicate email notifications for every order confirmation. Likely a queue processing bug.",
+        "customer": "Eva Thompson",
+        "priority": "high",
+        "status": "resolved",
+        "createdAt": "2026-04-05T11:15:00Z"
+    },
+    {
+        "id": "TKT-006",
+        "title": "Password reset link expires too quickly",
+        "description": "The password reset link expires within 5 minutes, which is too short. Users request at least 30 minutes.",
+        "customer": "Frank Lee",
+        "priority": "medium",
+        "status": "open",
+        "createdAt": "2026-04-06T13:00:00Z"
+    },
+    {
+        "id": "TKT-007",
+        "title": "CSV import fails for large files",
+        "description": "Uploading CSV files larger than 5MB causes a 504 gateway timeout. Smaller files work fine.",
+        "customer": "Grace Patel",
+        "priority": "high",
+        "status": "open",
+        "createdAt": "2026-04-07T15:45:00Z"
+    },
+    {
+        "id": "TKT-008",
+        "title": "Search results show outdated data",
+        "description": "Search returns stale results even after data has been updated. Cache invalidation may not be working correctly.",
+        "customer": "Henry Nguyen",
+        "priority": "medium",
+        "status": "in_progress",
+        "createdAt": "2026-04-08T08:00:00Z"
+    },
+    {
+        "id": "TKT-009",
+        "title": "Account deletion does not remove user data",
+        "description": "After deleting an account, the user's personal data remains in the database. This is a GDPR compliance issue.",
+        "customer": "Isabella Rossi",
+        "priority": "critical",
+        "status": "open",
+        "createdAt": "2026-04-09T16:20:00Z"
+    },
+    {
+        "id": "TKT-010",
+        "title": "UI misalignment on tablet devices",
+        "description": "Several UI elements overlap on tablets with a screen width between 768px and 1024px. Buttons are partially hidden.",
+        "customer": "James Wright",
+        "priority": "low",
+        "status": "closed",
+        "createdAt": "2026-04-10T10:05:00Z"
+    },
+    {
+        "id": "TKT-011",
+        "title": "Two-factor authentication not working",
+        "description": "Users with 2FA enabled are unable to log in. The OTP code is rejected even when entered correctly within the time window.",
+        "customer": "Karen Brown",
+        "priority": "critical",
+        "status": "in_progress",
+        "createdAt": "2026-04-11T07:50:00Z"
+    },
+    {
+        "id": "TKT-012",
+        "title": "Slow page load on the reports section",
+        "description": "The reports page takes over 15 seconds to load when there are more than 1,000 records. Query optimization needed.",
+        "customer": "Liam Chen",
+        "priority": "medium",
+        "status": "open",
+        "createdAt": "2026-04-12T12:30:00Z"
+    },
+    {
+        "id": "TKT-013",
+        "title": "Notification badge count incorrect",
+        "description": "The notification bell shows a count of unread messages that does not match the actual number of unread items.",
+        "customer": "Mia Garcia",
+        "priority": "low",
+        "status": "resolved",
+        "createdAt": "2026-04-13T14:55:00Z"
+    },
+    {
+        "id": "TKT-014",
+        "title": "API rate limit error not handled gracefully",
+        "description": "When the API rate limit is hit, the app crashes with an unhandled exception instead of showing a user-friendly error message.",
+        "customer": "Noah Wilson",
+        "priority": "medium",
+        "status": "open",
+        "createdAt": "2026-04-14T09:10:00Z"
+    },
+    {
+        "id": "TKT-015",
+        "title": "Profile picture upload fails for PNG files",
+        "description": "Uploading a PNG profile picture results in a 400 error. JPG files work fine. The issue appears to be a MIME type validation bug.",
+        "customer": "Olivia Davis",
+        "priority": "high",
+        "status": "in_progress",
+        "createdAt": "2026-04-15T11:40:00Z"
+    }
+]
